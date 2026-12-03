@@ -22,7 +22,9 @@ export default async function HomePage() {
       <section className="home-hero">
         <div className="home-hero-inner">
           <div className="home-copy">
-            <div className="eyebrow home-eyebrow">Buenaventura · Valle del Cauca</div>
+            <div className="eyebrow home-eyebrow">
+              Navidad en Buenaventura · Valle del Cauca
+            </div>
             <h1 className="home-title">
               <span>Edwin Janes</span>
               <span>Patiño Minotta</span>
@@ -30,6 +32,16 @@ export default async function HomePage() {
             <p className="home-lead">
               Abogado y contador público al servicio de Buenaventura.
             </p>
+            <aside className="holiday-greeting" aria-label="Saludo de Navidad">
+              <i className="bi bi-stars" aria-hidden="true" />
+              <span>
+                <strong>Que la esperanza ilumine estas fiestas</strong>
+                <span>
+                  Paz, unión y alegría para cada familia de nuestra
+                  Buenaventura.
+                </span>
+              </span>
+            </aside>
             <div className="btn-row home-actions">
               <Link href="/formacion" className="btn btn-primary">
                 Conoce su historia

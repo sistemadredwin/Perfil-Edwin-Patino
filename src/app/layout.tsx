@@ -5,6 +5,7 @@ import "./globals.css";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { ScrollExperience } from "@/components/ScrollExperience";
+import { HolidayPageFrame } from "@/components/HolidayPageFrame";
 import { getProfile } from "@/lib/data";
 import { getSiteUrl, isSampleMode } from "@/lib/site";
 
@@ -93,7 +94,9 @@ export default function RootLayout({
       </head>
       <body>
         <SiteHeader />
-        <main id="contenido">{children}</main>
+        <main id="contenido">
+          <HolidayPageFrame>{children}</HolidayPageFrame>
+        </main>
         <SiteFooter />
         <ScrollExperience />
       </body>

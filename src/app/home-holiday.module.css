@@ -1,0 +1,137 @@
+.page {
+  position: relative;
+  isolation: isolate;
+  min-height: calc(100svh - 110px);
+}
+
+.inner {
+  padding-top: 36px;
+}
+
+.home {
+  padding-top: 0;
+}
+
+.page :global(.home-stat)::before,
+.page :global(.home-story)::before,
+.page :global(.home-story .eyebrow)::before {
+  display: none !important;
+  content: none !important;
+}
+
+.decorations {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.figure {
+  position: absolute;
+  display: block;
+  font-size: clamp(27px, 2.7vw, 36px);
+  line-height: 1;
+  filter: drop-shadow(0 3px 3px rgb(24 37 28 / 12%));
+  animation: float 4s ease-in-out infinite;
+}
+
+.santa {
+  top: 8%;
+  left: 1%;
+}
+
+.snowman {
+  top: 23%;
+  right: 3.5%;
+  animation-delay: 700ms;
+}
+
+.reindeer {
+  top: 41%;
+  left: 1%;
+  animation-delay: 1.2s;
+}
+
+.elf {
+  top: 62%;
+  right: 3.5%;
+  animation-delay: 400ms;
+}
+
+.penguin {
+  top: 81%;
+  left: 13%;
+  animation-delay: 1.5s;
+}
+
+.tree {
+  top: 93%;
+  right: 13%;
+  animation-delay: 900ms;
+}
+
+@media (max-width: 760px) {
+  .figure {
+    font-size: 26px;
+  }
+
+  .inner .santa,
+  .inner .reindeer,
+  .inner .penguin {
+    left: -7px;
+  }
+
+  .inner .snowman,
+  .inner .elf,
+  .inner .tree {
+    right: -7px;
+  }
+
+  .santa {
+    top: 6%;
+    left: 0.5%;
+  }
+
+  .snowman {
+    top: 22%;
+    right: 2%;
+  }
+
+  .reindeer {
+    top: 40%;
+    left: 0.5%;
+  }
+
+  .elf {
+    top: 61%;
+    right: 2%;
+  }
+
+  .penguin {
+    top: 80%;
+    left: 9%;
+  }
+
+  .tree {
+    top: 93%;
+    right: 8%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .figure {
+    animation: none;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-3deg);
+  }
+
+  50% {
+    transform: translate3d(0, -9px, 0) rotate(4deg);
+  }
+}
